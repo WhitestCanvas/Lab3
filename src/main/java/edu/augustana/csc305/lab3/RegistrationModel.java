@@ -18,4 +18,12 @@ public class RegistrationModel {
         return lastName;
     }
 
+//    private void updateFirstName() {
+//        model.getFirstName().set(view.getFirstNameField().getText());
+//    }
+//
+//    private void updateLastName() {
+//        model.getLastName().set(view.getLastNameField().getText());
+//    }
+
 }

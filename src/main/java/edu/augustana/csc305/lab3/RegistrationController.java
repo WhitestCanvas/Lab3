@@ -8,4 +8,9 @@ public class RegistrationController {
     public RegistrationView getView() {
         return this.view;
     }
+
+//    public RegistrationController() {
+//        view.getFirstNameField().textProperty().subscribe(() -> updateFirstName());
+//        // And similar for last name.
+//    }
 }
